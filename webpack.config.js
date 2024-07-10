@@ -3,7 +3,7 @@ const { shareAll, withModuleFederationPlugin } = require('@angular-architects/mo
 module.exports = withModuleFederationPlugin({
 
   remotes: {
-    "boilerplate-module-federation-mfe1": "http://localhost:4201/remoteEntry.js",
+    //"boilerplate-module-federation-mfe1": "http://localhost:4201/remoteEntry.js",
   },
 
   shared: {
