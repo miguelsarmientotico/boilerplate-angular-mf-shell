@@ -6,8 +6,8 @@ export const routes: Routes = [
     path: 'remote',
     loadComponent: () =>
       loadRemoteModule({
-        type: 'module',
-        remoteEntry: "http://localhost:4201/remoteEntry.js",
+        type: 'manifest',
+        remoteName: "mfe1",
         exposedModule: './Component',
       })
         .then(m => {
