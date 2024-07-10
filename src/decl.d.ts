@@ -1,0 +1,1 @@
+declare module 'boilerplate-module-federation-mfe1/Component';
